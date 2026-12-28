@@ -1,6 +1,6 @@
 # Getting started
 
-This is the example documentation of the [Apiward demo](https://github.com/rahuljhs/apiward-demo). The company and its API are made up.
+This is the example documentation of the [Apiward demo](https://github.com/apiward/apiward-demo). The company and its API are made up.
 
 ## Try an operation
 
@@ -16,4 +16,4 @@ This is the example documentation of the [Apiward demo](https://github.com/rahul
 
 ## Have this for your API
 
-This page is [one small HTML file](https://github.com/rahuljhs/apiward-demo/blob/main/index.html). It is published [after the checks have passed](https://github.com/rahuljhs/apiward-demo/blob/main/.github/workflows/docs.yml). The [guide](https://github.com/rahuljhs/apiward/blob/main/docs/embed.md) has the rest.
+This page is [one small HTML file](https://github.com/apiward/apiward-demo/blob/main/index.html). It is published [after the checks have passed](https://github.com/apiward/apiward-demo/blob/main/.github/workflows/docs.yml). The [guide](https://github.com/apiward/apiward/blob/main/docs/embed.md) has the rest.

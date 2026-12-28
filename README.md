@@ -1,10 +1,10 @@
 # Apiward demo
 
-Two things that [Apiward](https://github.com/rahuljhs/apiward) does for your APIs:
+Two things that [Apiward](https://github.com/apiward/apiward) does for your APIs:
 
 **➡ [Open the example pull request](../../pull/1)** to see what it says when a change breaks an API: look at the comment, the failed check, and the annotations under "Files changed".
 
-**➡ [Open the documentation](https://rahuljhs.github.io/apiward-demo/)** of the Orders API here, with a mock that answers **Send**, and both of its versions.
+**➡ [Open the documentation](https://apiward.github.io/apiward-demo/)** of the Orders API here, with a mock that answers **Send**, and both of its versions.
 
 The pull request adds support for several currencies. It looks reasonable in review, but it breaks existing clients of both APIs in this repository.
 
@@ -25,7 +25,7 @@ The pull request adds support for several currencies. It looks reasonable in rev
 With Node 24 or later:
 
 ```bash
-git clone https://github.com/rahuljhs/apiward-demo && cd apiward-demo
+git clone https://github.com/apiward/apiward-demo && cd apiward-demo
 npx apiward check                        # rules: no problems on main
 npx apiward mock orders                  # a server that answers as the API says; Ctrl+C stops it
 python3 -m http.server 8123              # the documentation, on http://127.0.0.1:8123
@@ -35,7 +35,7 @@ npx apiward check                        # finds the rule violations
 npx apiward diff --base origin/main      # finds the breaking changes
 ```
 
-Or paste your own spec into the [playground](https://rahuljhs.github.io/apiward/); nothing is uploaded.
+Or paste your own spec into the [playground](https://apiward.github.io/apiward/); nothing is uploaded.
 
 To use it in your repository: `npx apiward init`, then copy the workflows you want. For `docs.yml`, set **Settings → Pages → Source** to **GitHub Actions**.
 
