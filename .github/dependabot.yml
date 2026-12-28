@@ -6,9 +6,9 @@ updates:
     directory: /
     target-branch: main
     schedule: { interval: daily }
-    cooldown: { default-days: 3, exclude: ["rahuljhs/apiward*"] }
+    cooldown: { default-days: 3, exclude: ["apiward/apiward*"] }
   - package-ecosystem: github-actions
     directory: /
     target-branch: multi-currency
     schedule: { interval: daily }
-    cooldown: { default-days: 3, exclude: ["rahuljhs/apiward*"] }
+    cooldown: { default-days: 3, exclude: ["apiward/apiward*"] }
