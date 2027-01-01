@@ -15,7 +15,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
-      - uses: apiward/apiward/action@v0.68
+      - uses: apiward/apiward/action@v0.78
 
   publish:
     needs: check
